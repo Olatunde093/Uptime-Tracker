@@ -1,0 +1,50 @@
+{
+  "shared": {
+    "selectors": {
+      "riskContinue": "#btnContinue",
+      "username": "#txtusername",
+      "password": "#txtpassword",
+      "signIn": "#btnsignin",
+      "mfaCode": "#content_txtSecurityCode",
+      "mfaValidate": "#content_btnValidate",
+      "dashboard": "#div_partnerinfo .panel-heading .row"
+    }
+  },
+  "sites": [
+    {
+      "id": "kinley",
+      "name": "Kinley Securities",
+      "baseUrl": "https://etrade.kinleysecuritiesltd.com/",
+      "usernameEnv": "KINLEY_USERNAME",
+      "passwordEnv": "KINLEY_PASSWORD",
+      "enabled": true
+    },
+    {
+      "id": "valmon",
+      "name": "Valmon Securities",
+      "baseUrl": "https://etrade.valmonsecurities.com/",
+      "usernameEnv": "VALMON_USERNAME",
+      "passwordEnv": "VALMON_PASSWORD",
+      "totpSecretEnv": "VALMON_TOTP_SECRET",
+      "enabled": false
+    },
+    {
+      "id": "parthian",
+      "name": "Parthian Securities",
+      "baseUrl": "https://etrade.parthiansecuritiesng.com/",
+      "usernameEnv": "PARTHIAN_USERNAME",
+      "passwordEnv": "PARTHIAN_PASSWORD",
+      "enabled": false,
+      "emailMfa": {
+        "senderNames": [
+          "Parthian Trade"
+        ],
+        "senderAddresses": [
+          "info@parthiansecuritiesng.com"
+        ],
+        "subject": "OTP for login",
+        "digits": 6
+      }
+    }
+  ]
+}

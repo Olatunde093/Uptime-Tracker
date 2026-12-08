@@ -1,0 +1,22 @@
+{
+  "name": "etrade-monitor",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Playwright uptime and login journey monitor for eTrade portals",
+  "main": "src/monitor.js",
+  "scripts": {
+    "install-browser": "playwright install chromium",
+    "check": "node src/monitor.js",
+    "dashboard": "node src/dashboard.js",
+    "test-teams": "node src/test-teams.js"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.6.0",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "isomorphic-fetch": "^3.0.0",
+    "otpauth": "^9.6.0",
+    "playwright": "^1.50.0"
+  }
+}

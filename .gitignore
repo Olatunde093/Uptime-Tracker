@@ -1,0 +1,11 @@
+node_modules/
+.env
+data/
+logs/
+screenshots/
+traces/
+playwright-report/
+test-results/
+*.db
+*.db-shm
+*.db-wal

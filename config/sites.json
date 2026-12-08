@@ -1,0 +1,329 @@
+{
+  "shared": {
+    "selectors": {
+      "riskContinue": "#btnContinue",
+      "username": "#txtusername",
+      "password": "#txtpassword",
+      "signIn": "#btnsignin",
+      "mfaCode": "#content_txtSecurityCode",
+      "mfaValidate": "#content_btnValidate",
+      "dashboard": "#div_partnerinfo .panel-heading .row"
+    }
+  },
+  "sites": [
+    {
+      "id": "bestworth",
+      "name": "Bestworth Asset & Trust",
+      "baseUrl": "https://etrade.bestworth-ltd.com/",
+      "usernameEnv": "BESTWORTH_USERNAME",
+      "passwordEnv": "BESTWORTH_PASSWORD",
+      "mode": "login",
+      "enabled": true
+    },
+    {
+      "id": "chartwell",
+      "name": "Chartwell Securities",
+      "baseUrl": "https://etrade.chartwell.com.ng/",
+      "usernameEnv": "CHARTWELL_USERNAME",
+      "passwordEnv": "CHARTWELL_PASSWORD",
+      "mode": "login",
+      "enabled": true
+    },
+    {
+      "id": "crown",
+      "name": "Crown Capital",
+      "baseUrl": "https://etrade.crowncapitalng.com/",
+      "usernameEnv": "CROWN_USERNAME",
+      "passwordEnv": "CROWN_PASSWORD",
+      "mode": "login",
+      "dashboardWaitMs": 30000,
+      "enabled": true
+    },
+    {
+      "id": "elelyon",
+      "name": "El-Elyon Securities",
+      "baseUrl": "https://etrade.el-elyonsecurities.org/",
+      "usernameEnv": "ELELYON_USERNAME",
+      "passwordEnv": "ELELYON_PASSWORD",
+      "mode": "login",
+      "enabled": true
+    },
+    {
+      "id": "fbc",
+      "name": "FBC Trust",
+      "baseUrl": "https://etrade.fbcfinancialservices.com.ng/",
+      "usernameEnv": "FBC_USERNAME",
+      "passwordEnv": "FBC_PASSWORD",
+      "mode": "login",
+      "dashboardWaitMs": 30000,
+      "enabled": true
+    },
+    {
+      "id": "fundvine",
+      "name": "Fundvine Securities",
+      "baseUrl": "https://etrade.fundvinesecurities.com/",
+      "usernameEnv": "FUNDVINE_USERNAME",
+      "passwordEnv": "FUNDVINE_PASSWORD",
+      "mode": "login",
+      "dashboardWaitMs": 30000,
+      "enabled": true
+    },
+    {
+      "id": "globalview",
+      "name": "Globalview Capital",
+      "baseUrl": "https://gtrade.globalviewng.com/",
+      "usernameEnv": "GLOBALVIEW_USERNAME",
+      "passwordEnv": "GLOBALVIEW_PASSWORD",
+      "mode": "login",
+      "dashboardWaitMs": 30000,
+      "enabled": true
+    },
+    {
+      "id": "icon",
+      "name": "ICON Stockbrokers",
+      "baseUrl": "https://etrade.iconstockbrokersltd.com/",
+      "usernameEnv": "ICON_USERNAME",
+      "passwordEnv": "ICON_PASSWORD",
+      "mode": "login",
+      "emailMfa": {
+        "folderName": "Icon",
+        "senderNames": [
+          "Icon Trade"
+        ],
+        "senderAddresses": [
+          "info@iconstockbrokersltd.com"
+        ],
+        "subjectContains": "OTP for login",
+        "otpDigits": 6
+      },
+      "enabled": true
+    },
+    {
+      "id": "isaml",
+      "name": "Investment Sharks",
+      "baseUrl": "https://etrade.isamsecurities.ng/",
+      "usernameEnv": "ISAML_USERNAME",
+      "passwordEnv": "ISAML_PASSWORD",
+      "mode": "login",
+      "emailMfa": {
+        "folderName": "InvestmentSharks",
+        "senderNames": [
+          "SharkTradeNG"
+        ],
+        "senderAddresses": [
+          "admin@isamsecurities.ng",
+          "admin=isamsecurities.ng@oms.isaml.com"
+        ],
+        "subjectContains": "OTP for login",
+        "otpDigits": 6
+      },
+      "enabled": true
+    },
+    {
+      "id": "lighthouse",
+      "name": "Lighthouse Capital",
+      "baseUrl": "https://etrade.lighthousecapital.ng/",
+      "mode": "availability",
+      "navigationAttempts": 2,
+      "repeatBaseUrl": true,
+      "retryDelayMs": 3000,
+      "navigationTimeoutMs": 45000,
+      "enabled": true
+    },
+    {
+      "id": "mainstreet",
+      "name": "Mainstreet Bank Securities",
+      "baseUrl": "https://etrade.mainstreetbanksecurities.com/",
+      "mode": "availability",
+      "enabled": true
+    },
+    {
+      "id": "mega",
+      "name": "Mega Equities",
+      "baseUrl": "https://etrade.megaequities.com/",
+      "mode": "availability",
+      "securitySoftwareMayBlock": true,
+      "enabled": true
+    },
+    {
+      "id": "parthian",
+      "name": "Parthian Securities",
+      "baseUrl": "https://etrade.parthiansecuritiesng.com/",
+      "usernameEnv": "PARTHIAN_USERNAME",
+      "passwordEnv": "PARTHIAN_PASSWORD",
+      "mode": "login",
+      "emailMfa": {
+        "folderName": "Parthian",
+        "senderNames": [
+          "Parthian Trade"
+        ],
+        "senderAddresses": [
+          "info@parthiansecuritiesng.com"
+        ],
+        "subjectContains": "OTP for login",
+        "otpDigits": 6
+      },
+      "enabled": true
+    },
+    {
+      "id": "pivot",
+      "name": "Pivot Capital",
+      "baseUrl": "https://etrade.pivotcapitalltd.com/",
+      "usernameEnv": "PIVOT_USERNAME",
+      "passwordEnv": "PIVOT_PASSWORD",
+      "mode": "login",
+      "enabled": true
+    },
+    {
+      "id": "resort",
+      "name": "Resort Securities",
+      "baseUrl": "https://etrade.resortsecurities.com/",
+      "usernameEnv": "RESORT_USERNAME",
+      "passwordEnv": "RESORT_PASSWORD",
+      "mode": "login",
+      "emailMfa": {
+        "folderName": "Resort",
+        "senderNames": [
+          "Resort Trade"
+        ],
+        "senderAddresses": [
+          "contact@resortsecurities.com"
+        ],
+        "subjectContains": "OTP for login",
+        "otpDigits": 6
+      },
+      "enabled": true
+    },
+    {
+      "id": "royal",
+      "name": "Royal Guaranty & Trust",
+      "baseUrl": "https://etrade.royalguarantytrustltd.com/",
+      "usernameEnv": "ROYAL_USERNAME",
+      "passwordEnv": "ROYAL_PASSWORD",
+      "mode": "login",
+      "enabled": true
+    },
+    {
+      "id": "scmc",
+      "name": "SCMC",
+      "baseUrl": "https://etrade.scmcgroup.com/",
+      "usernameEnv": "SCMC_USERNAME",
+      "passwordEnv": "SCMC_PASSWORD",
+      "mode": "login",
+      "dashboardWaitMs": 30000,
+      "enabled": true
+    },
+    {
+      "id": "solidrock",
+      "name": "Solidrock Investment",
+      "baseUrl": "https://etrade.solidrocksecng.com/",
+      "usernameEnv": "SOLIDROCK_USERNAME",
+      "passwordEnv": "SOLIDROCK_PASSWORD",
+      "mode": "login",
+      "enabled": true
+    },
+    {
+      "id": "tiddo",
+      "name": "Tiddo Securities",
+      "baseUrl": "https://etrade.tiddosecurities.com/",
+      "usernameEnv": "TIDDO_USERNAME",
+      "passwordEnv": "TIDDO_PASSWORD",
+      "mode": "login",
+      "dashboardWaitMs": 30000,
+      "enabled": true
+    },
+    {
+      "id": "topmost",
+      "name": "Topmost Securities",
+      "baseUrl": "https://etrade.topmostsecurities.com.ng/",
+      "usernameEnv": "TOPMOST_USERNAME",
+      "passwordEnv": "TOPMOST_PASSWORD",
+      "mode": "login",
+      "enabled": true
+    },
+    {
+      "id": "transworld",
+      "name": "Transworld Investments",
+      "baseUrl": "https://etrade.transworld.com.ng/",
+      "usernameEnv": "TRANSWORLD_USERNAME",
+      "passwordEnv": "TRANSWORLD_PASSWORD",
+      "mode": "login",
+      "emailMfa": {
+        "folderName": "Transworld",
+        "senderNames": [
+          "Transworld Trade"
+        ],
+        "senderAddresses": [
+          "admin@transworld.com.ng"
+        ],
+        "subjectContains": "OTP for login",
+        "otpDigits": 6
+      },
+      "enabled": true
+    },
+    {
+      "id": "valmon",
+      "name": "Valmon Securities",
+      "baseUrl": "https://etrade.valmonsecurities.com/",
+      "usernameEnv": "VALMON_USERNAME",
+      "passwordEnv": "VALMON_PASSWORD",
+      "mode": "login",
+      "totpSecretEnv": "VALMON_TOTP_SECRET",
+      "totpIssuer": "Valmon Securities",
+      "totpAlgorithm": "SHA1",
+      "totpDigits": 6,
+      "totpPeriod": 30,
+      "enabled": true
+    },
+    {
+      "id": "dlm",
+      "name": "DLM",
+      "baseUrl": "https://etrade.dlm.group/",
+      "usernameEnv": "DLM_USERNAME",
+      "passwordEnv": "DLM_PASSWORD",
+      "mode": "login",
+      "enabled": true
+    },
+    {
+      "id": "kinley",
+      "name": "Kinley",
+      "baseUrl": "https://etrade.kinleysecuritiesltd.com/",
+      "usernameEnv": "KINLEY_USERNAME",
+      "passwordEnv": "KINLEY_PASSWORD",
+      "mode": "login",
+      "enabled": true
+    },
+    {
+      "id": "ecl",
+      "name": "ECL",
+      "baseUrl": "https://etrade.eclassetmgt.com/",
+      "usernameEnv": "ECL_USERNAME",
+      "passwordEnv": "ECL_PASSWORD",
+      "mode": "login",
+      "enabled": true
+    },
+    {
+      "id": "coronation",
+      "name": "Coronation",
+      "baseUrl": "https://etrade.coronationsl.com/",
+      "usernameEnv": "CORONATION_USERNAME",
+      "passwordEnv": "CORONATION_PASSWORD",
+      "mode": "login",
+      "navigationAttempts": 3,
+      "retryDelayMs": 5000,
+      "navigationTimeoutMs": 60000,
+      "waitUntil": "commit",
+      "enabled": true
+    },
+
+    {
+      "id": "Imperial",
+      "name": "Imperial",
+      "baseUrl": "https://etrade.imperialasset.com.ng/",
+      "usernameEnv": "IMPERIAL_USERNAME",
+      "passwordEnv": "IMPERIAL_PASSWORD",
+      "mode": "login",
+      "enabled": true
+    }
+  ]
+}
